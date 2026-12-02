@@ -3,7 +3,7 @@
 This is a resume and portfolio website. It offers resumes for different software roles
 and links to projects that visitors can explore on GitHub.
 
-**Live site:** [professional-jfr.github.io/Resume](https://professional-jfr.github.io/Resume/)
+**Live site:** [professional-jfr.github.io/Resume-Variations](https://professional-jfr.github.io/Resume-Variations/)
 
 ## What’s included
 
