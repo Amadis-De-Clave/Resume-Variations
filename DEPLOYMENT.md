@@ -1,11 +1,10 @@
 # Deployment
 
 The public site is hosted on GitHub Pages at
-https://professional-jfr.github.io/Resume-Variations/. The repository's Pages configuration
+https://amadis-de-clave.github.io/Resume-Variations/. The repository's Pages configuration
 publishes the root of `main`; updates merged to `main` become public automatically.
-The CI workflow checks the TypeScript build and local site references, but it does not
-gate the legacy Pages publisher. Review pull requests and confirm CI is green before
-merging changes that affect the site.
+Run the local checks below before publishing changes; the Pages publisher does not
+run them automatically.
 
 ## Local production-like check
 

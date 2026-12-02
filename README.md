@@ -3,7 +3,7 @@
 This is a resume and portfolio website. It offers resumes for different software roles
 and links to projects that visitors can explore on GitHub.
 
-**Live site:** [professional-jfr.github.io/Resume-Variations](https://professional-jfr.github.io/Resume-Variations/)
+**Live site:** [amadis-de-clave.github.io/Resume-Variations](https://amadis-de-clave.github.io/Resume-Variations/)
 
 ## What’s included
 
@@ -18,7 +18,6 @@ and links to projects that visitors can explore on GitHub.
 - **CSS** for shared, responsive screen and print styling
 - **TypeScript** for typed browser-side interactions, compiled to JavaScript
 - **GitHub Pages** for static site hosting
-- **GitHub Actions** for continuous integration
 
 ## Engineering highlights
 
@@ -26,7 +25,6 @@ and links to projects that visitors can explore on GitHub.
 - Landing-page SEO metadata, social-sharing tags, and structured data.
 - Shared styling across resume pages, with layouts adapted for print.
 - A site-check script validates page metadata and local references; `npm test` runs it after the TypeScript build.
-- CI runs the build and site checks, and verifies that committed generated JavaScript is up to date.
 - GitHub project statistics are loaded client-side and cached, while resume content remains usable if the API is unavailable.
 
 ## Why I built it
