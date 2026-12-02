@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Antonio - Resume (General SWE)</title>
+  <meta name="description" content="Resume (General SWE). Print-ready resume for Antonio." />
+  <meta name="theme-color" content="#0d1117" />
+  <link rel="stylesheet" href="./styles.css" />
+  <script src="./dist/theme-toggle.js" defer></script>
+</head>
+<body class="resume-page">
+  <div class="no-print">
+    <button type="button" class="btn-download" onclick="window.print()">⬇ Save as PDF</button>
+  </div>
+
+  <div class="page page-1">
+    <header class="resume-header">
+      <h1>Antonio</h1>
+    </header>
+
+    <main>
+      <section>
+        <h2 class="section-title">Education</h2>
+        <div class="entry-header">
+          <span class="entry-title">M.S. in Computer Science | Grand Canyon University | GPA: 3.98 / 4.00</span>
+          <span class="entry-meta">Graduated Oct 2025</span>
+        </div>
+      </section>
+
+      <section>
+        <h2 class="section-title">Relevant Experience</h2>
+
+        <div class="exp-item">
+          <div class="entry-header">
+            <span class="entry-title">↗ <a href="https://github.com/Professional-JFR/SignalFlow" target="_blank" rel="noopener noreferrer">SignalFlow</a></span>
+            <span class="entry-meta">2026</span>
+          </div>
+          <ul>
+            <li>Built a <strong>Java</strong> and <strong>Spring Boot</strong> service that groups similar application logs to help spot recurring problems.</li>
+            <li>Saved log records in <strong>PostgreSQL</strong> and used <strong>Docker</strong> to test the service with its database.</li>
+          </ul>
+        </div>
+
+        <div class="exp-item">
+          <div class="entry-header">
+            <span class="entry-title">↗ <a href="https://github.com/Professional-JFR/ShipSafeFlags" target="_blank" rel="noopener noreferrer">ShipSafeFlags</a></span>
+            <span class="entry-meta">2026</span>
+          </div>
+          <ul>
+            <li>Built a <strong>TypeScript</strong>, <strong>Node.js</strong>, and <strong>React</strong> app for enabling features for selected groups before wider release.</li>
+            <li>Stored environment settings and change history in <strong>PostgreSQL</strong>; the interface updates without a page refresh.</li>
+          </ul>
+        </div>
+
+        <div class="exp-item">
+          <div class="entry-header">
+            <span class="entry-title">↗ <a href="https://github.com/Professional-JFR/A.I.-Incident-Triage" target="_blank" rel="noopener noreferrer">A.I.-Incident-Triage</a></span>
+            <span class="entry-meta">2026</span>
+          </div>
+          <ul>
+            <li>Built a <strong>Python</strong> and <strong>FastAPI</strong> service that scores problem reports, finds similar reports, and suggests response guides.</li>
+            <li>Used clear rules by default with an optional language-model provider; <strong>PostgreSQL</strong> stores results and <strong>Redis</strong> speeds repeat lookups.</li>
+          </ul>
+        </div>
+
+        <div class="exp-item">
+          <div class="entry-header">
+            <span class="entry-title">↗ <a href="https://github.com/Professional-JFR/Resume" target="_blank" rel="noopener noreferrer">Resume (Multi-Version, ATS-Targeted)</a> | ↗ <a href="https://professional-jfr.github.io/Resume/" target="_blank" rel="noopener noreferrer">Live Site</a></span>
+            <span class="entry-meta">2026</span>
+          </div>
+          <ul>
+            <li>Built a multi-version site with <strong>TypeScript</strong>, <strong>JavaScript</strong>, <strong>HTML</strong>, and <strong>CSS</strong> to present role-specific experience.</li>
+            <li>Published it on <strong>GitHub Pages</strong> and used <strong>GitHub Actions</strong> to build and check the site automatically.</li>
+          </ul>
+        </div>
+
+        <div class="exp-item">
+          <div class="entry-header">
+            <span class="entry-title">IT Intern - Great Hearts Academy</span>
+            <span class="entry-meta">Oct 2019 - May 2020</span>
+          </div>
+          <ul>
+            <li>Provided hands-on device and software support to keep daily campus operations running smoothly. (<strong>End-User Support</strong>)</li>
+          </ul>
+        </div>
+      </section>
+    </main>
+  </div>
+
+  <div class="page page-2">
+    <section>
+      <h2 class="section-title">Skills</h2>
+      <ul class="skills-list">
+        <li><strong>Languages:</strong> TypeScript, JavaScript, Python, Java, SQL, HTML, CSS, C++</li>
+        <li><strong>Backend & APIs:</strong> REST APIs, Node.js, Express.js, Spring Boot, FastAPI</li>
+        <li><strong>AI Applications:</strong> Optional language-model integration, rule-based fallback, severity classification, duplicate matching, response-guide suggestions</li>
+        <li><strong>Data & Storage:</strong> PostgreSQL, Redis, SQL query optimization</li>
+        <li><strong>Tools:</strong> Docker, Docker Compose, GitHub Actions, Git, Linux; AWS (familiar)</li>
+        <li><strong>Frontend & Real-time:</strong> React, Vite, SSE (server-sent events)</li>
+        <li><strong>Platforms:</strong> iOS, Android, macOS, Windows</li>
+        <li><strong>Tools & Testing:</strong> k6, autocannon, integration testing, observability (Actuator, Prometheus)</li>
+      </ul>
+    </section>
+
+    <p class="entry-sub">
+      <strong>Additional Background:</strong> Current full-time occupation is Crisis Therapist (3+ years). Prior full-time professional roles include Private Investigator, Case Manager, Paraprofessional, and Security Officer. Additional college degrees obtained include M.S. in Forensice Pyschology, B.S. in Justice Studies, Associates in Arts, and Associates in Science.
+    </p>
+  </div>
+</body>
+</html>
