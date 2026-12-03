@@ -142,7 +142,7 @@ body.resume-page .entry-title {
   }
 
 body.resume-page .entry-meta {
-    font-style: italic;
+    font-style: normal;
     font-weight: 400;
     margin-left: auto;
     white-space: nowrap;
@@ -247,13 +247,13 @@ body.resume-page a[href*="github.com"]::before {
     }
 
     body.resume-page .resume-header h1 {
-      font-size: 13.2pt;
+      font-size: 14pt;
       line-height: 1.12;
       margin: 0 0 2px;
     }
 
     body.resume-page .contact-line {
-      font-size: 10.8pt;
+      font-size: 12pt;
       line-height: 1.12;
       margin: 0;
     }
@@ -264,8 +264,8 @@ body.resume-page a[href*="github.com"]::before {
     body.resume-page li,
     body.resume-page .skills-list li,
     body.resume-page .entry-sub {
-      font-size: 9.85pt !important;
-      line-height: 1.32 !important;
+      font-size: 10pt !important;
+      line-height: 1.5 !important;
     }
 
     body.resume-page section {
