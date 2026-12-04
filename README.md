@@ -16,11 +16,12 @@ and links to projects that visitors can explore on GitHub.
 
 - **HTML** for page structure and content
 - **CSS** for shared, responsive screen and print styling
-- **TypeScript** for typed browser-side interactions, compiled to JavaScript
+- **TypeScript and React** for typed browser-side interactions, bundled to JavaScript
 - **GitHub Pages** for static site hosting
 
 ## Engineering highlights
 
+- A React-powered resume search that filters the existing resume links as visitors type; the static links remain available if JavaScript is unavailable.
 - Accessibility-minded markup, labeled controls, visible keyboard focus, and reduced-motion support.
 - Landing-page SEO metadata, social-sharing tags, and structured data.
 - Shared styling across resume pages, with layouts adapted for print.
@@ -43,7 +44,7 @@ npm run build
 npm test
 ```
 
-The TypeScript build writes browser JavaScript to `dist/`; those generated files are committed so the static site can serve the interactions directly.
+The TypeScript build writes browser JavaScript to `dist/`, including a bundled React resume search; those generated files are committed so the static site can serve the interactions directly without a runtime or CDN dependency.
 
 See [DEPLOYMENT.md](DEPLOYMENT.md) for the current GitHub Pages publishing setup and
 the static-hosting requirements.
