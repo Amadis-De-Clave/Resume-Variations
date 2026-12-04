@@ -2,11 +2,18 @@
   "name": "resume-hub",
   "private": true,
   "scripts": {
-    "build": "tsc --project tsconfig.json",
+    "build": "tsc --project tsconfig.json && tsc --project tsconfig.react.json && esbuild src/resume-selector.tsx --bundle --minify --jsx=automatic --format=iife --target=es2020 --outfile=dist/resume-selector.js",
     "check": "node scripts/check-site.js",
     "test": "npm run build && npm run check"
   },
+  "dependencies": {
+    "react": "19.2.0",
+    "react-dom": "19.2.0"
+  },
   "devDependencies": {
+    "@types/react": "19.2.2",
+    "@types/react-dom": "19.2.2",
+    "esbuild": "0.27.0",
     "typescript": "5.9.3"
   }
 }

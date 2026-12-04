@@ -13,10 +13,12 @@ npm ci
 npm test
 ```
 
-The site is static and needs no server, runtime secrets, or database. To host it
-elsewhere, publish the repository's HTML pages, `styles.css`, and `dist/` directory
-as static assets. Preserve the `/Resume-Variations/` base path when using a project-site URL, or
-adjust links if publishing at a domain root.
+The site is static and needs no server, runtime secrets, or database. React is
+bundled into `dist/resume-selector.js`, so hosting does not require a separate
+React CDN or runtime setup. To host it elsewhere, publish the repository's HTML
+pages, `styles.css`, and `dist/` directory as static assets. Preserve the
+`/Resume-Variations/` base path when using a project-site URL, or adjust links if
+publishing at a domain root.
 
 ## Rollback
 
